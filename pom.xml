@@ -1,16 +1,44 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project xmlns="http://maven.apache.org/POM/4.0.0"
          xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+
     <modelVersion>4.0.0</modelVersion>
 
     <groupId>io.github.alm5awi94</groupId>
     <artifactId>helloworld101</artifactId>
-    <version>1.0-SNAPSHOT</version>
+    <version>1.0.0</version>
+
+    <name>HelloWorld101</name>
+    <description>A Java library published by alm5awi94.</description>
+    <url>https://github.com/alm5awi94/HelloWorld101</url>
+
+    <licenses>
+        <license>
+            <name>GNU General Public License v3.0</name>
+            <url>https://www.gnu.org/licenses/gpl-3.0.txt</url>
+            <distribution>repo</distribution>
+        </license>
+    </licenses>
+
+    <developers>
+        <developer>
+            <id>alm5awi94</id>
+            <name>Project Maintainer</name>
+            <url>https://github.com/alm5awi94</url>
+        </developer>
+    </developers>
+
+    <scm>
+        <connection>scm:git:https://github.com/alm5awi94/HelloWorld101.git</connection>
+        <developerConnection>scm:git:ssh://git@github.com/alm5awi94/HelloWorld101.git</developerConnection>
+        <url>https://github.com/alm5awi94/HelloWorld101</url>
+    </scm>
 
     <properties>
         <maven.compiler.source>17</maven.compiler.source>
         <maven.compiler.target>17</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
 
 </project>
